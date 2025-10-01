@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Profil Feed Tailwind</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-sm sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="font-bold text-lg">MyFeed</a>
+      <div class="space-x-4 text-sm">
+        <a href="#" class="hover:underline">Beranda</a>
+        <a href="#" class="hover:underline">Jelajah</a>
+        <a href="#" class="hover:underline">Notifikasi</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header Profil -->
+  <header class="max-w-6xl mx-auto px-4 py-8">
+    <div class="grid md:grid-cols-12 gap-6 items-center">
+      <!-- Foto Profil -->
+      <div class="col-span-4 md:col-span-3 flex justify-center md:justify-start">
+        <img src="assets/img/PROFILE IG.jpg" alt="Profile" class="rounded-full w-36 h-36 object-cover shadow" />
+      </div>
+      <!-- Bio -->
+      <div class="col-span-12 md:col-span-6 order-2 md:order-1">
+        <h2 class="text-2xl font-semibold">@Tyooskie</h2>
+        <p class="font-medium">Tiyo Cahyo Nugroho</p>
+        <p class="text-sm text-gray-600">Software Engineering <a href="#" class="text-blue-500">Design</a></p>
+      </div>
+      <!-- Tombol Aksi -->
+      <div class="col-span-12 md:col-span-3 order-1 md:order-2 flex md:justify-end justify-center space-x-2">
+        <button class="bg-blue-500 text-white px-4 py-2 rounded-md text-sm">Follow</button>
+        <button class="border px-4 py-2 rounded-md text-sm">Message</button>
+        <button class="border px-3 py-2 rounded-md text-sm"><i class="fa-solid fa-gear"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Statistik -->
+  <section class="max-w-6xl mx-auto px-4 mb-6 grid grid-cols-3 text-center">
+    <div>
+      <p class="font-bold text-lg">12</p>
+      <p class="text-xs text-gray-500">Post</p>
+    </div>
+    <div>
+      <p class="font-bold text-lg">1JT</p>
+      <p class="text-xs text-gray-500">Followers</p>
+    </div>
+    <div>
+      <p class="font-bold text-lg">1</p>
+      <p class="text-xs text-gray-500">Follow</p>
+    </div>
+  </section>
+
+  <!-- Feed Foto -->
+  <main class="max-w-6xl mx-auto px-4 mb-8">
+    <!-- Grid responsif: mobile 1 | tablet 2-3 | desktop 4 -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      <!-- 12 Foto -->
+      <div class="aspect-square overflow-hidden rounded-md shadow">
+        <img src="assets/img/foto 1.jpg" class="w-full h-full object-cover" alt="Post 1" />
+      </div>
+      <div class="aspect-square overflow-hidden rounded-md shadow">
+        <img src="assets/img/foto 2.jpg" class="w-full h-full object-cover" alt="Post 2" />
+      </div>
+      <div class="aspect-square overflow-hidden rounded-md shadow">
+        <img src="assets/img/foto 3.jpg" class="w-full h-full object-cover" alt="Post 3" />
+      </div>
+      <div class="aspect-square overflow-hidden rounded-md shadow">
+        <img src="assets/img/foto 4.jpg" class="w-full h-full object-cover" alt="Post 4" />
+      </div>
+      <div class="aspect-square overflow-hidden rounded-md shadow">
+        <img src="assets/img/foto 5.jpg" class="w-full h-full object-cover" alt="Post 5" />
+      </div>
+      <div class="aspect-square overflow-hidden rounded-md shadow">
+        <img src="assets/img/foto 6.jpg" class="w-full h-full object-cover" alt="Post 6" />
+      </div>
+      <div class="aspect-square overflow-hidden rounded-md shadow">
+        <img src="assets/img/foto 7.jpg" class="w-full h-full object-cover" alt="Post 7" />
+      </div>
+      <div class="aspect-square overflow-hidden rounded-md shadow">
+        <img src="assets/img/foto 8.jpg" class="w-full h-full object-cover" alt="Post 8" />
+      </div>
+      <div class="aspect-square overflow-hidden rounded-md shadow">
+        <img src="assets/img/foto 9.jpg" class="w-full h-full object-cover" alt="Post 9" />
+      </div>
+      <div class="aspect-square overflow-hidden rounded-md shadow">
+        <img src="assets/img/foto 10.jpg" class="w-full h-full object-cover" alt="Post 10" />
+      </div>
+      <div class="aspect-square overflow-hidden rounded-md shadow">
+        <img src="assets/img/foto 11.jpg" class="w-full h-full object-cover" alt="Post 11" />
+      </div>
+      <div class="aspect-square overflow-hidden rounded-md shadow">
+        <img src="assets/img/foto 12.jpg" class="w-full h-full object-cover" alt="Post 12" />
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t py-4 text-center text-sm text-gray-500">
+    © 2025 MyFeed — Profil Tailwind
+  </footer>
+
+  <!-- Font Awesome untuk icon -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+</body>
+</html>
